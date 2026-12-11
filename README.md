@@ -1,5 +1,5 @@
 
-# 🇧🇩 Code of Victory — Bangladesh Victory Day 2026
+# 🇧🇩 Code of Victory - Bangladesh Victory Day 2026
 
 A cinematic Victory Day poster created entirely with Python.
 
