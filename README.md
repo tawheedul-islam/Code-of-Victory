@@ -7,7 +7,13 @@ This project celebrates the spirit of Bangladesh's independence and the sacrific
 
 ## 🎨 Project Preview
 
-![Victory Day Poster](output/victory_poster.png)
+<p align="center">
+  <img
+    src="./output/victory_poster.png"
+    alt="Code of Victory - Bangladesh Victory Day poster"
+    width="600"
+  />
+</p>
 
 ## ✨ Features
 
@@ -87,5 +93,5 @@ Every visual element is generated through Python code without using conventional
 
 Dedicated to the freedom fighters and martyrs whose sacrifices gave us an independent Bangladesh.
 
-**The Price of Freedom — Honour the Past, Inspire the Future.**
+**The Price of Freedom - Honour the Past, Inspire the Future.**
 
